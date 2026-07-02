@@ -84,24 +84,7 @@ function ChatMessages({ chatMessages }) {
 }
 
 function App() {
-  const [chatMessages, updaterMessages] = React.useState([
-    {
-      message: "hello",
-      sender: "user",
-    },
-    {
-      message: "hi!",
-      sender: "robot",
-    },
-    {
-      message: "can you help me?",
-      sender: "user",
-    },
-    {
-      message: "yes, How can I help you?",
-      sender: "robot",
-    },
-  ]);
+  const [chatMessages, updaterMessages] = React.useState([]);
 
   return (
     <>
